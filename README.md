@@ -1,4 +1,4 @@
-# Valentine's Puzzle
+# Valentine's Puzzle 
 
 A interactive sliding puzzle website to ask someone to be your Valentine!
 
